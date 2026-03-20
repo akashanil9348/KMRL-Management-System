@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend
+kmrl-app/node_modules/
+kmrl-app/dist/
+kmrl-app/.vite/
+kmrl-app/vite.log
+
+# Backend
+kmrl-backend/venv/
+kmrl-backend/__pycache__/
+kmrl-backend/*.db
+kmrl-backend/.env
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local tooling
+tools/
